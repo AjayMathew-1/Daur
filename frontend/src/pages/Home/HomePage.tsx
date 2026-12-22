@@ -40,7 +40,7 @@ export default function HomePage() {
                 className="inline-flex items-center gap-2 rounded-full bg-[#7C1D26] px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#FFF7ED] shadow-xs transition hover:bg-[#63151D] sm:text-[11px]"
               >
                 <span aria-hidden="true">&#127876;</span>
-                <span>Christmas Offer &bull; Buy @ &#8377;299</span>
+                <span>Christmas Offer &bull; Buy 2 @ &#8377;299</span>
               </a>
 
               <h1 className="mt-6 font-serif text-4xl font-medium leading-[1.12] tracking-tight text-[#2B1B12] sm:text-5xl lg:text-6xl">
@@ -62,7 +62,7 @@ export default function HomePage() {
                   href="#collections"
                   className="inline-flex min-h-12 items-center justify-center bg-[#7C1D26] px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#FFF7ED] transition-colors hover:bg-[#61151D]"
                 >
-                  Shop Christmas Offer @ &#8377;299
+                  Christmas Offer: Buy 2 @ &#8377;299
                 </a>
                 <a
                   href="#founder"
@@ -86,7 +86,7 @@ export default function HomePage() {
             <p className="mt-2 font-serif text-xl font-medium tracking-wide sm:mt-0 sm:text-2xl">
               Christmas Special Offer &mdash;{' '}
               <span className="font-semibold text-[#FDE6C4] underline decoration-[#FDE6C4]/60 underline-offset-4">
-                Buy @ &#8377;299
+                Buy 2 @ &#8377;299
               </span>
             </p>
           </div>
@@ -104,7 +104,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
           <div className="mx-auto max-w-2xl text-center">
             <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#7C1D26]">
-              Christmas Collection &bull; Buy @ &#8377;299
+              Christmas Collection &bull; Buy 2 @ &#8377;299
             </p>
             <h2 className="mt-3 font-serif text-3xl font-medium tracking-tight text-[#2B1B12] sm:text-4xl lg:text-5xl">
               Featured Collection
@@ -169,7 +169,7 @@ export default function HomePage() {
                 Personal Styling &amp; Direct Orders
               </p>
               <h2 className="mt-3 font-serif text-3xl font-normal leading-snug text-[#F9ECDE] sm:text-4xl">
-                Order your Christmas Offer piece @ &#8377;299 directly on WhatsApp
+                Grab our Christmas Offer &mdash; Buy 2 @ &#8377;299 directly on WhatsApp
               </h2>
               <p className="mt-3 text-sm leading-7 text-[#DECBB6]">
                 Message us on WhatsApp at{' '}

@@ -36,7 +36,7 @@ export const PRODUCTS: ProductItem[] = [
     id: 'daur-pro-1',
     name: 'Blush Pink Bow-Back Peplum Top',
     category: 'Christmas Special Edit',
-    offerTag: 'Christmas Offer • Buy @ ₹299',
+    offerTag: 'Christmas Offer • Buy 2 @ ₹299',
     price: 299,
     description:
       'A graceful V-neck camisole peplum top in soft pastel blush pink, finished with princess-seam tailoring in front and a statement tie-back bow.',

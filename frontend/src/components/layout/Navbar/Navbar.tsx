@@ -22,7 +22,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 w-full">
       {/* Top Announcement Ribbon */}
       <div className="bg-[#7C1D26] px-4 py-2 text-center text-[10px] font-semibold uppercase tracking-[0.22em] text-[#FFF7ED] sm:text-[11px]">
-        &#127876; Christmas Special Offer &mdash; Buy @ &#8377;299 &bull; Order Now on WhatsApp
+        &#127876; Christmas Special Offer &mdash; Buy 2 @ &#8377;299 &bull; Order Now on WhatsApp
       </div>
 
       {/* Main Navigation Bar */}
