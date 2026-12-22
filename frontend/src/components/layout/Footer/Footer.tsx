@@ -22,7 +22,7 @@ export default function Footer() {
             </div>
           ))}
 
-          {/* Column 3: Instagram & Phone Contacts */}
+          {/* Column 3: Instagram, WhatsApp & Phone Contact */}
           <div className="py-6 md:py-0 lg:col-span-3">
             <FooterContact contact={footerData.contact} />
           </div>

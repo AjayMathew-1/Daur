@@ -26,7 +26,7 @@ export function OwnerSection() {
           {/* Founder Story */}
           <div className="text-center lg:col-span-7 lg:text-left">
             <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#A67C46]">
-              Meet The Owner
+              Meet the Owner
             </p>
 
             <h2 className="mt-3 font-serif text-4xl font-medium tracking-tight text-[#2B1B12] sm:text-5xl">
